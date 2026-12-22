@@ -7,13 +7,16 @@
         'history':     { top: 'church-intro' },
         'people':      { top: 'church-intro' },
         'worship':     { top: 'church-intro' },
-        'map':         { top: 'church-intro' },
+        'map':         { top: 'church-intro', sub: 'map' },
         'sermon':      { top: 'sermon' },
         'new-family':  { top: 'education' },
         'nurture':     { top: 'education' },
-        'kids':        { top: 'next-gen' },
-        'youth':       { top: 'next-gen' },
+        'infants':    { top: 'next-gen', sub: 'infants' },
+        'kids':       { top: 'next-gen', sub: 'kids' },
+        'teens':      { top: 'next-gen', sub: 'teens' },
+        'young':      { top: 'next-gen', sub: 'young' },
         'news':        { top: 'news' },
+        'missions':    { top: 'news', sub: 'missions' },
     };
 
     function loadHTML(id, url) {

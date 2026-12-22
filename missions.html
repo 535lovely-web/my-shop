@@ -1,0 +1,92 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>선교지 소식 — 모라중앙교회</title>
+    <meta name="description" content="모라중앙교회가 함께하는 선교지와 교회·기관">
+    <meta property="og:type" content="website">
+    <meta property="og:site_name" content="모라중앙교회">
+    <meta property="og:title" content="선교지 소식 — 모라중앙교회">
+    <meta property="og:description" content="모라중앙교회가 함께하는 선교지와 교회·기관">
+    <meta property="og:image" content="https://images.unsplash.com/photo-1501630834273-4b5604d2ee31?w=1200&q=80">
+    <meta property="og:url" content="https://vibecoding-seven-phi.vercel.app/missions.html">
+    <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+KR:wght@300;400;500;700&display=swap" rel="stylesheet">
+    <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css" rel="stylesheet">
+    <link rel="stylesheet" href="/css/style.css">
+    <style>
+        /* ── Page Hero ── */
+        .page-hero { background: var(--primary); color: white; padding: 56px 0 44px; text-align: center; }
+        .breadcrumb { font-size: 0.78rem; color: rgba(255,255,255,0.6); letter-spacing: 1px; margin-bottom: 14px; }
+        .breadcrumb span { color: rgba(255,255,255,0.9); }
+        .page-hero h1 { font-size: clamp(1.8rem, 4vw, 2.6rem); font-weight: 700; letter-spacing: -0.5px; }
+        .page-hero-bar { width: 40px; height: 3px; background: rgba(255,255,255,0.5); margin: 16px auto 0; border-radius: 2px; }
+
+        /* ── 명단 ── */
+        .mission-intro { padding: 56px 20px 0; text-align: center; font-size: clamp(1.1rem, 2.4vw, 1.35rem); font-weight: 700; color: var(--primary); word-break: keep-all; }
+        .mission-section { padding: 48px 0 60px; }
+        .mission-section.alt { background: var(--surface); }
+        .mission-title { font-size: 1.25rem; font-weight: 700; color: var(--primary); margin-bottom: 20px; }
+        .mission-list { list-style: none; display: grid; grid-template-columns: repeat(4, 1fr); gap: 14px; }
+        .mission-list li { background: white; border: 1px solid var(--border); border-radius: var(--radius-md); padding: 18px 20px; }
+        .mission-list strong { display: block; font-size: 1.05rem; color: var(--primary); }
+        .mission-list span { font-size: 0.92rem; color: var(--fg-2); }
+        @media (max-width: 900px) { .mission-list { grid-template-columns: repeat(3, 1fr); } }
+        @media (max-width: 600px) { .mission-list { grid-template-columns: repeat(2, 1fr); gap: 10px; } .mission-list li { padding: 14px; } }
+    </style>
+</head>
+<body data-page="missions">
+
+    <div id="site-header"></div>
+
+    <!-- Page Hero -->
+    <div class="page-hero">
+        <div class="breadcrumb">교회 소식 &nbsp;›&nbsp; <span>선교지 소식</span></div>
+        <h1>선교지 소식</h1>
+        <div class="page-hero-bar"></div>
+    </div>
+
+    <p class="mission-intro">모라중앙교회가 기도로 함께하는 선교지와 교회입니다</p>
+
+    <section class="mission-section">
+        <div class="inner">
+            <h2 class="mission-title">해외 선교지</h2>
+            <ul class="mission-list">
+                <li><strong>필리핀</strong><span>안용진</span></li>
+                <li><strong>필리핀</strong><span>노정희</span></li>
+                <li><strong>우간다</strong><span>홍세기</span></li>
+                <li><strong>인도네시아</strong><span>윤상혁</span></li>
+                <li><strong>네팔</strong><span>코이노니아</span></li>
+                <li><strong>일본</strong><span>정남철</span></li>
+                <li><strong>타지키스탄</strong><span>홍빛</span></li>
+                <li><strong>인도</strong><span>이처음</span></li>
+                <li><strong>태국</strong><span>김현기</span></li>
+                <li><strong>튀르키예</strong><span>김규광</span></li>
+                <li><strong>케냐</strong><span>지동오</span></li>
+            </ul>
+        </div>
+    </section>
+
+    <section class="mission-section alt">
+        <div class="inner">
+            <h2 class="mission-title">국내 교회와 기관</h2>
+            <ul class="mission-list">
+                <li><strong>원동중리교회</strong><span>추석순</span></li>
+                <li><strong>행복나눔교회</strong><span>변상구</span></li>
+                <li><strong>명지동일교회</strong><span>강규모</span></li>
+                <li><strong>서광교회</strong><span>조신일</span></li>
+                <li><strong>주나움교회</strong><span>정찬도</span></li>
+                <li><strong>연일샘교회</strong><span>정섭호</span></li>
+                <li><strong>하늘영광교회</strong><span>안승환</span></li>
+                <li><strong>어린이전도협회</strong><span>박종희</span></li>
+                <li><strong>외국인대학</strong><span>오성학</span></li>
+                <li><strong>사랑의집</strong><span>강한구</span></li>
+            </ul>
+        </div>
+    </section>
+
+    <div id="site-footer"></div>
+
+    <script src="/js/components.js"></script>
+</body>
+</html>

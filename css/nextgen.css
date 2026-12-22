@@ -1,0 +1,55 @@
+/* 다음세대(유치부·유초등부·중고등부·청년부) 공통 스타일 */
+
+/* ── Page Hero ── */
+.page-hero { background: var(--primary); color: white; padding: 56px 0 44px; text-align: center; }
+.breadcrumb { font-size: 0.78rem; color: rgba(255,255,255,0.6); letter-spacing: 1px; margin-bottom: 14px; }
+.breadcrumb span { color: rgba(255,255,255,0.9); }
+.page-hero h1 { font-size: clamp(1.8rem, 4vw, 2.6rem); font-weight: 700; letter-spacing: -0.5px; }
+.page-hero-bar { width: 40px; height: 3px; background: rgba(255,255,255,0.5); margin: 16px auto 0; border-radius: 2px; }
+
+/* ── 부서 탭 ── */
+.ng-tabs { display: flex; justify-content: center; border-bottom: 1px solid var(--border); }
+.ng-tabs a { padding: 16px 24px; font-size: 0.95rem; font-weight: 500; color: var(--fg-2); border-bottom: 3px solid transparent; white-space: nowrap; }
+.ng-tabs a:hover { color: var(--primary); }
+.ng-tabs a[aria-current] { color: var(--primary); font-weight: 700; border-bottom-color: var(--primary); }
+
+/* ── 소개 ── */
+.ng-intro { padding: 56px 0 48px; text-align: center; word-break: keep-all; }
+.ng-lead { font-size: clamp(1.15rem, 2.6vw, 1.5rem); font-weight: 700; color: var(--primary); margin-bottom: 12px; }
+.ng-lead + p { color: var(--fg-2); max-width: 620px; margin: 0 auto; }
+
+.ng-time-title { font-size: 0.85rem; font-weight: 500; color: var(--fg-2); margin: 28px 0 8px; }
+.ng-time { display: flex; flex-wrap: wrap; justify-content: center; gap: 12px; }
+.ng-time div { background: var(--primary-light); border-radius: var(--radius-md); padding: 14px 28px; }
+.ng-time dt { font-size: 0.88rem; font-weight: 500; color: var(--fg-2); }
+.ng-time dd { font-size: 1.15rem; font-weight: 700; color: var(--primary); }
+
+.ng-section { padding-bottom: 56px; }
+.ng-title { font-size: 1.25rem; font-weight: 700; color: var(--primary); margin-bottom: 20px; }
+.ng-video { display: block; width: 100%; max-width: 860px; height: auto; max-height: 75vh; margin: 0 auto; background: #000; border-radius: var(--radius-md); }
+
+/* ── 사진: 자르지 않고 줄 높이를 맞춤 (--r = 가로/세로 비율) ── */
+.ng-gallery { display: flex; flex-wrap: wrap; gap: 12px; }
+.ng-gallery::after { content: ''; flex-grow: 9999; }
+.ng-gallery a { flex: var(--r) 1 calc(var(--r) * 230px); max-width: 100%; aspect-ratio: var(--r); overflow: hidden; border-radius: var(--radius-sm); background: var(--surface); }
+.ng-gallery img { display: block; width: 100%; height: 100%; object-fit: cover; transition: opacity var(--dur) var(--ease); }
+.ng-gallery a:hover img { opacity: 0.88; }
+
+/* ── 문의 ── */
+.ng-contact { background: var(--surface); padding: 44px 0; text-align: center; word-break: keep-all; }
+.ng-contact p { margin-bottom: 16px; }
+
+/* ── 크게 보기 ── */
+.ng-viewer { border: none; margin: auto; padding: 0; width: 100vw; height: 100vh; height: 100dvh; max-width: none; max-height: none; background: rgba(8,16,32,0.94); color: white; }
+.ng-viewer[open] { display: flex; flex-direction: column; align-items: center; justify-content: center; gap: 14px; }
+.ng-viewer img { max-width: 92vw; max-height: 80vh; object-fit: contain; }
+.ng-viewer button { position: absolute; width: 48px; height: 48px; border: none; border-radius: 50%; background: rgba(0,0,0,0.5); color: white; font-size: 1.7rem; line-height: 1; cursor: pointer; }
+.ng-viewer button:hover { background: rgba(0,0,0,0.8); }
+.ng-close { top: 16px; right: 16px; }
+.ng-prev { left: 16px; top: calc(50% - 24px); }
+.ng-next { right: 16px; top: calc(50% - 24px); }
+
+@media (max-width: 600px) {
+    .ng-tabs a { flex: 1; padding: 14px 4px; text-align: center; font-size: 0.88rem; }
+    .ng-gallery a { flex: 1 1 100%; }
+}

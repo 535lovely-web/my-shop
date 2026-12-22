@@ -41,7 +41,7 @@
         .slide-next { right: 20px; }
 
         /* ── Worship Banner ── */
-        .worship-banner { background: var(--primary); color: white; }
+        .worship-banner { background: var(--primary); color: white; scroll-margin-top: 72px; }
         .worship-banner .inner { display: grid; grid-template-columns: repeat(4, 1fr); }
         .worship-item { padding: 28px 24px; text-align: center; border-right: 1px solid rgba(255,255,255,0.12); transition: background 0.2s; }
         .worship-item:last-child { border-right: none; }
@@ -60,6 +60,7 @@
         .news-list .badge { background: var(--primary); color: white; font-size: 0.68rem; padding: 2px 7px; border-radius: 10px; white-space: nowrap; }
         .news-list .title { color: #333; flex: 1; overflow: hidden; text-overflow: ellipsis; white-space: nowrap; cursor: pointer; transition: color 0.2s; }
         .news-list .title:hover { color: var(--primary); }
+        .news-list .scripture { display: block; font-size: 0.8rem; color: #777; }
         .news-list .date { color: #aaa; font-size: 0.8rem; white-space: nowrap; }
         .video-wrap { position: relative; width: 100%; padding-top: 56.25%; border-radius: 8px; overflow: hidden; margin-top: 16px; background: #000; cursor: pointer; display: block; }
         .video-thumb-img { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; transition: opacity 0.2s; }
@@ -186,7 +187,7 @@
                     <p>모라중앙교회에 오신 것을 환영합니다</p>
                     <div class="slide-ctas">
                         <a href="/pastor.html" class="btn-primary">담임목사 인사말</a>
-                        <a href="#" class="btn-ghost">예배 안내</a>
+                        <a href="#worship" class="btn-ghost">예배 안내</a>
                     </div>
                 </div>
             </div>
@@ -197,7 +198,7 @@
                     <h2>주일 예배에<br>초대합니다</h2>
                     <p>오전 11:00 · 오후 3:00</p>
                     <div class="slide-ctas">
-                        <a href="#" class="btn-primary">예배 안내 보기</a>
+                        <a href="#worship" class="btn-primary">예배 안내 보기</a>
                     </div>
                 </div>
             </div>
@@ -208,7 +209,7 @@
                     <h2>다음 세대를<br>세워갑니다</h2>
                     <p>유치부 · 유초등부 · 중고등부 · 청년부</p>
                     <div class="slide-ctas">
-                        <a href="#" class="btn-primary">다음세대 알아보기</a>
+                        <a href="/infants.html" class="btn-primary">다음세대 알아보기</a>
                     </div>
                 </div>
             </div>
@@ -223,7 +224,7 @@
     </section>
 
     <!-- Worship Banner -->
-    <div class="worship-banner">
+    <div class="worship-banner" id="worship">
         <div class="inner">
             <div class="worship-item">
                 <div class="worship-day">Sunday</div>
@@ -265,20 +266,19 @@
                 </div>
                 <div class="sermon-block">
                     <h3 class="block-title">최근 설교</h3>
-                    <a class="video-wrap" href="https://www.youtube.com/watch?v=DIrvuiKWnn0" target="_blank" rel="noopener">
-                        <img class="video-thumb-img" src="https://img.youtube.com/vi/DIrvuiKWnn0/maxresdefault.jpg" alt="수고함으로 좋은 상을 얻을 것임이라">
+                    <a class="video-wrap" href="https://www.youtube.com/watch?v=SUvLwuTD7Lo" target="_blank" rel="noopener">
+                        <img class="video-thumb-img" src="https://img.youtube.com/vi/SUvLwuTD7Lo/hqdefault.jpg" alt="임마누엘, 그 이름 예수">
                         <div class="video-play-overlay">
                             <div class="video-play-btn">▶</div>
-                            <span class="video-play-label">수고함으로 좋은 상을 얻을 것임이라</span>
                         </div>
                     </a>
                     <a class="youtube-link" href="https://www.youtube.com/@MorajoongangChurch" target="_blank" rel="noopener">
                         <i class="fa-brands fa-youtube"></i> 유튜브 채널에서 더보기
                     </a>
                     <ul class="news-list" style="margin-top:8px;">
-                        <li><a class="title" href="https://www.youtube.com/watch?v=DIrvuiKWnn0" target="_blank">수고함으로 좋은 상을 얻을 것임이라</a><span class="date">2025.03.30</span></li>
-                        <li><a class="title" href="https://www.youtube.com/@MorajoongangChurch" target="_blank">주일 설교 — 제목을 입력하세요</a><span class="date">2025.03.23</span></li>
-                        <li><a class="title" href="https://www.youtube.com/@MorajoongangChurch" target="_blank">주일 설교 — 제목을 입력하세요</a><span class="date">2025.03.16</span></li>
+                        <li><a class="title" href="https://www.youtube.com/watch?v=SUvLwuTD7Lo" target="_blank" rel="noopener">임마누엘, 그 이름 예수<small class="scripture">이사야 7장 10~14절</small></a><span class="date">2026.12.20</span></li>
+                        <li><a class="title" href="https://www.youtube.com/watch?v=1KUWj9ryHZM" target="_blank" rel="noopener">성탄의 선물<small class="scripture">누가복음 1장 26~35절</small></a><span class="date">2026.12.13</span></li>
+                        <li><a class="title" href="https://www.youtube.com/watch?v=9QPsl7RX7UA" target="_blank" rel="noopener">베들레헴 에브라다야<small class="scripture">마태복음 2장 1~6절</small></a><span class="date">2026.12.06</span></li>
                     </ul>
                 </div>
             </div>
@@ -297,18 +297,18 @@
                     <div class="quick-icon"><i class="fa-brands fa-youtube"></i></div>
                     <p>설교 영상</p>
                 </div>
-                <div class="quick-item">
+                <a class="quick-item" href="#worship">
                     <div class="quick-icon"><i class="fa-solid fa-church"></i></div>
                     <p>예배 안내</p>
-                </div>
+                </a>
                 <div class="quick-item">
                     <div class="quick-icon"><i class="fa-solid fa-images"></i></div>
                     <p>포토앨범</p>
                 </div>
-                <div class="quick-item">
+                <a class="quick-item" href="/map.html">
                     <div class="quick-icon"><i class="fa-solid fa-location-dot"></i></div>
                     <p>찾아오시는 길</p>
-                </div>
+                </a>
             </div>
         </div>
     </div>
