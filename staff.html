@@ -54,8 +54,8 @@
 
         .staff-photo {
             flex-shrink: 0;
-            width: 90px;
-            height: 110px;
+            width: 180px;
+            aspect-ratio: 4 / 5;
             border-radius: 4px;
             overflow: hidden;
             border: 1px solid var(--border);
@@ -92,7 +92,7 @@
 
         .elder-grid {
             display: grid;
-            grid-template-columns: repeat(5, 1fr);
+            grid-template-columns: repeat(auto-fill, 180px);
             gap: 16px;
         }
 
@@ -105,7 +105,7 @@
 
         .elder-photo {
             width: 100%;
-            aspect-ratio: 1 / 1;
+            aspect-ratio: 4 / 5;
             border-radius: 4px;
             overflow: hidden;
             border: 1px solid var(--border);
@@ -123,11 +123,6 @@
             color: #333;
         }
 
-        .elder-grid-small {
-            grid-template-columns: repeat(4, 1fr);
-        }
-
-        .elder-grid-six { grid-template-columns: repeat(6, 1fr); }
 
         /* ── 사진 준비 전 ── */
         .no-photo {
@@ -146,14 +141,11 @@
         /* ── Responsive ── */
         @media (max-width: 900px) {
             .staff-row { grid-template-columns: 1fr; }
-            .elder-grid { grid-template-columns: repeat(3, 1fr); }
-            .elder-grid-small { grid-template-columns: repeat(3, 1fr); }
         }
         @media (max-width: 600px) {
             .elder-grid { grid-template-columns: repeat(2, 1fr); }
-            .elder-grid-small { grid-template-columns: repeat(2, 1fr); }
             .staff-card { flex-direction: column; align-items: center; text-align: center; }
-            .staff-photo { width: 110px; height: 130px; }
+            .staff-photo { width: calc(50vw - 28px); }
         }
     </style>
 </head>
@@ -178,7 +170,7 @@
                 <div class="staff-row">
                     <div class="staff-card">
                         <div class="staff-photo">
-                            <img src="/images/pastorphoto.png" alt="이성희 담임목사">
+                            <img src="/images/people/이성희 담임목사.jpg" alt="이성희 담임목사" width="800" height="1000">
                         </div>
                         <div class="staff-info">
                             <div class="staff-name-badge">이성희 담임목사</div>
@@ -195,7 +187,7 @@
                 <div class="staff-row">
                     <div class="staff-card">
                         <div class="staff-photo">
-                            <img src="/images/권진덕 부목사.png" alt="권진덕 부목사">
+                            <img src="/images/people/권진덕 부목사.jpg" alt="권진덕 부목사" width="800" height="1000">
                         </div>
                         <div class="staff-info">
                             <div class="staff-name-badge">권진덕 부목사</div>
@@ -203,7 +195,7 @@
                     </div>
                     <div class="staff-card">
                         <div class="staff-photo">
-                            <img src="/images/서감사 강도사.jpg" alt="서감사 강도사">
+                            <img src="/images/people/서감사 강도사.jpg" alt="서감사 강도사" width="800" height="1000">
                         </div>
                         <div class="staff-info">
                             <div class="staff-name-badge">서감사 강도사</div>
@@ -280,25 +272,25 @@
             <!-- 시무장로 -->
             <div class="elder-group">
                 <div class="section-title">시무장로</div>
-                <div class="elder-grid elder-grid-six">
+                <div class="elder-grid">
                     <div class="elder-card">
-                        <div class="elder-photo"><img src="/images/001 김왕국 장로.jpg" alt="김왕국 장로"></div>
+                        <div class="elder-photo"><img src="/images/people/김왕국 장로.jpg" alt="김왕국 장로" width="800" height="1000"></div>
                         <div class="elder-name">김왕국 장로</div>
                     </div>
                     <div class="elder-card">
-                        <div class="elder-photo"><img src="/images/002 김일만 장로.jpg" alt="김일만 장로"></div>
+                        <div class="elder-photo"><img src="/images/people/김일만 장로.jpg" alt="김일만 장로" width="800" height="1000"></div>
                         <div class="elder-name">김일만 장로</div>
                     </div>
                     <div class="elder-card">
-                        <div class="elder-photo"><img src="/images/003 이형필 장로.jpg" alt="이형필 장로"></div>
+                        <div class="elder-photo"><img src="/images/people/이형필 장로.jpg" alt="이형필 장로" width="800" height="1000"></div>
                         <div class="elder-name">이형필 장로</div>
                     </div>
                     <div class="elder-card">
-                        <div class="elder-photo"><img src="/images/004 노중철 장로.jpg" alt="노중철 장로"></div>
+                        <div class="elder-photo"><img src="/images/people/노중철 장로.jpg" alt="노중철 장로" width="800" height="1000"></div>
                         <div class="elder-name">노중철 장로</div>
                     </div>
                     <div class="elder-card">
-                        <div class="elder-photo"><img src="/images/005 서정중 장로.jpg" alt="서정중 장로"></div>
+                        <div class="elder-photo"><img src="/images/people/서정중 장로.jpg" alt="서정중 장로" width="800" height="1000"></div>
                         <div class="elder-name">서정중 장로</div>
                     </div>
                     <div class="elder-card">
@@ -313,9 +305,9 @@
             <!-- 협동장로 -->
             <div class="elder-group">
                 <div class="section-title">협동장로</div>
-                <div class="elder-grid elder-grid-small">
+                <div class="elder-grid">
                     <div class="elder-card">
-                        <div class="elder-photo"><img src="/images/006 노용도 협동장로.png" alt="노용도 협동장로"></div>
+                        <div class="elder-photo"><img src="/images/people/노용도 협동장로.jpg" alt="노용도 협동장로" width="800" height="1000"></div>
                         <div class="elder-name">노용도 협동장로</div>
                     </div>
                 </div>
@@ -326,13 +318,13 @@
             <!-- 원로장로 -->
             <div class="elder-group">
                 <div class="section-title">원로장로</div>
-                <div class="elder-grid elder-grid-small">
+                <div class="elder-grid">
                     <div class="elder-card">
-                        <div class="elder-photo"><img src="/images/007 김진욱 원로장로.jpg" alt="김진욱 원로장로"></div>
+                        <div class="elder-photo"><img src="/images/people/김진욱 원로장로.jpg" alt="김진욱 원로장로" width="800" height="1000"></div>
                         <div class="elder-name">김진욱 원로장로</div>
                     </div>
                     <div class="elder-card">
-                        <div class="elder-photo"><img src="/images/008 김용해 원로장로.jpg" alt="김용해 원로장로"></div>
+                        <div class="elder-photo"><img src="/images/people/김용해 원로장로.jpg" alt="김용해 원로장로" width="800" height="1000"></div>
                         <div class="elder-name">김용해 원로장로</div>
                     </div>
                 </div>
@@ -343,13 +335,13 @@
             <!-- 은퇴장로 -->
             <div class="elder-group">
                 <div class="section-title">은퇴장로</div>
-                <div class="elder-grid elder-grid-small">
+                <div class="elder-grid">
                     <div class="elder-card">
-                        <div class="elder-photo"><img src="/images/009 최돈만 은퇴장로.jpg" alt="최돈만 은퇴장로"></div>
+                        <div class="elder-photo"><img src="/images/people/최돈만 은퇴장로.jpg" alt="최돈만 은퇴장로" width="800" height="1000"></div>
                         <div class="elder-name">최돈만 은퇴장로</div>
                     </div>
                     <div class="elder-card">
-                        <div class="elder-photo"><img src="/images/010 윤석철 은퇴장로.jpg" alt="윤석철 은퇴장로"></div>
+                        <div class="elder-photo"><img src="/images/people/윤석철 은퇴장로.jpg" alt="윤석철 은퇴장로" width="800" height="1000"></div>
                         <div class="elder-name">윤석철 은퇴장로</div>
                     </div>
                 </div>
